@@ -20767,7 +20767,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:01a0b9ca</spirit:value>
+            <spirit:value>9:41266c63</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20778,7 +20778,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:800c3808</spirit:value>
+            <spirit:value>9:2b4d2cf6</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20792,11 +20792,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Thu Jun 11 10:17:19 UTC 2026</spirit:value>
+            <spirit:value>Sat Jun 20 12:34:49 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:0cb3aa9e</spirit:value>
+            <spirit:value>9:eb540873</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20809,8 +20809,12 @@
         </spirit:fileSetRef>
         <spirit:parameters>
           <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Fri Nov 27 01:17:12 UTC 2026</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:01a0b9ca</spirit:value>
+            <spirit:value>9:41266c63</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20824,11 +20828,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sun Oct 04 14:26:23 UTC 2026</spirit:value>
+            <spirit:value>Fri Nov 27 01:15:08 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:01a0b9ca</spirit:value>
+            <spirit:value>9:41266c63</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20839,7 +20843,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:01a0b9ca</spirit:value>
+            <spirit:value>9:41266c63</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20855,11 +20859,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sun Oct 04 14:26:23 UTC 2026</spirit:value>
+            <spirit:value>Fri Nov 27 01:15:08 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:5904f184</spirit:value>
+            <spirit:value>9:7ac8233f</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20875,11 +20879,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sun Oct 04 14:26:23 UTC 2026</spirit:value>
+            <spirit:value>Fri Nov 27 01:15:08 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:5904f184</spirit:value>
+            <spirit:value>9:7ac8233f</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20895,11 +20899,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sun Oct 04 14:26:23 UTC 2026</spirit:value>
+            <spirit:value>Fri Nov 27 01:15:08 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:01a0b9ca</spirit:value>
+            <spirit:value>9:41266c63</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -20915,11 +20919,11 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>GENtimestamp</spirit:name>
-            <spirit:value>Sun Oct 04 14:26:23 UTC 2026</spirit:value>
+            <spirit:value>Fri Nov 27 01:15:08 UTC 2026</spirit:value>
           </spirit:parameter>
           <spirit:parameter>
             <spirit:name>outputProductCRC</spirit:name>
-            <spirit:value>9:01a0b9ca</spirit:value>
+            <spirit:value>9:41266c63</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -53402,7 +53406,7 @@
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="std_logic_vector">
         <spirit:name>C_PCIEBAR2AXIBAR_0</spirit:name>
-        <spirit:value spirit:format="bitString" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_PCIEBAR2AXIBAR_0" spirit:bitStringLength="64">0x0000000000000000</spirit:value>
+        <spirit:value spirit:format="bitString" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_PCIEBAR2AXIBAR_0" spirit:bitStringLength="64">0x0000000080000000</spirit:value>
       </spirit:modelParameter>
       <spirit:modelParameter spirit:dataType="std_logic_vector">
         <spirit:name>C_PCIEBAR2AXIBAR_1</spirit:name>
@@ -55798,7 +55802,7 @@
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>pciebar2axibar_axil_master</spirit:name>
-      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.pciebar2axibar_axil_master" spirit:order="48" spirit:configGroups="1 UnGrouped">0x00000000</spirit:value>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.pciebar2axibar_axil_master" spirit:order="48" spirit:configGroups="1 UnGrouped">0x80000000</spirit:value>
       <spirit:vendorExtensions>
         <xilinx:parameterInfo>
           <xilinx:enablement>
@@ -63633,6 +63637,7 @@
         <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.axilite_master_size" xilinx:valueSource="user"/>
         <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.axisten_freq" xilinx:valueSource="user"/>
         <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.mode_selection" xilinx:valueSource="user"/>
+        <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.pciebar2axibar_axil_master" xilinx:valueSource="user"/>
         <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.pf0_base_class_menu" xilinx:valueSource="user"/>
         <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.pf0_sub_class_interface_menu" xilinx:valueSource="user"/>
         <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.pl_link_cap_max_link_speed" xilinx:valueSource="user"/>

@@ -105,7 +105,7 @@
         "SEG009_SECURE_READ": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "SEG009_SECURE_WRITE": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "SEG010_BASE_ADDR": [ { "value": "0x0000000080000000", "value_src": "user", "resolve_type": "user", "format": "bitString", "usage": "all" } ],
-        "SEG010_SIZE": [ { "value": "28", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "SEG010_SIZE": [ { "value": "20", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "SEG010_SEP_ROUTE": [ { "value": "0b0000000000000000000000000000000000000000000000000000000000000100", "value_src": "user", "resolve_type": "user", "format": "bitString", "usage": "all" } ],
         "SEG010_SUPPORTS_READ": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "SEG010_SUPPORTS_WRITE": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -2090,7 +2090,7 @@
         "C_ENABLE_PIPELINING": [ { "value": "0x1", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
         "C_NUM_SEG": [ { "value": "12", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_SEG_BASE_ADDR_ARRAY": [ { "value": "0x00000000c000000000000000800000000000000041c00000000000004140000000000000412000000000000040830000000000004082000000000000408100000000000040800000000000004060000000000000400100000000000040000000", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
-        "C_SEG_SIZE_ARRAY": [ { "value": "0x0000000d0000001c000000100000000c0000001000000010000000100000001000000010000000100000001000000010", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
+        "C_SEG_SIZE_ARRAY": [ { "value": "0x0000000d00000014000000100000000c0000001000000010000000100000001000000010000000100000001000000010", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
         "C_SEG_SEP_ROUTE_ARRAY": [ { "value": "0x00000000000000030000000000000004000000000000000600000000000000010000000000000005000000000000000b000000000000000a00000000000000080000000000000007000000000000000200000000000000090000000000000000", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
         "C_SEG_SUPPORTS_READ_ARRAY": [ { "value": "0b111111111111", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
         "C_SEG_SUPPORTS_WRITE_ARRAY": [ { "value": "0b111111111111", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
@@ -2385,5 +2385,5 @@
       }
     }
   },
-  "checksum": "8385af70"
+  "checksum": "6c1aeabf"
 }

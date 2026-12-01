@@ -1859,6 +1859,9 @@
           "mode_selection": {
             "value": "Advanced"
           },
+          "pciebar2axibar_axil_master": {
+            "value": "0x80000000"
+          },
           "pf0_base_class_menu": {
             "value": "Memory_controller"
           },
@@ -2849,7 +2852,7 @@
               "SEG_mig_7series_0_memaddr": {
                 "address_block": "/mig_7series_0/memmap/memaddr",
                 "offset": "0x80000000",
-                "range": "256M"
+                "range": "1M"
               }
             }
           }
