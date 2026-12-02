@@ -11,10 +11,10 @@
         "S_PIPELINES": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M_PIPELINES": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "S_LATENCY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "NUM_SI": [ { "value": "12", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "NUM_MI": [ { "value": "5", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "NUM_SI": [ { "value": "14", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "NUM_MI": [ { "value": "8", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "TESTING_MODE": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "PAYLD_WIDTH": [ { "value": "154", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "PAYLD_WIDTH": [ { "value": "158", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M00_S00_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M00_S01_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M00_S02_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -27,8 +27,8 @@
         "M00_S09_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M00_S10_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M00_S11_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M00_S12_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M00_S13_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M00_S12_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M00_S13_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M00_S14_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M00_S15_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M01_S00_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -43,8 +43,8 @@
         "M01_S09_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M01_S10_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M01_S11_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M01_S12_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M01_S13_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M01_S12_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M01_S13_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M01_S14_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M01_S15_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M02_S00_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -59,8 +59,8 @@
         "M02_S09_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M02_S10_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M02_S11_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M02_S12_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M02_S13_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M02_S12_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M02_S13_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M02_S14_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M02_S15_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M03_S00_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -75,8 +75,8 @@
         "M03_S09_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M03_S10_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M03_S11_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M03_S12_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M03_S13_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M03_S12_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M03_S13_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M03_S14_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M03_S15_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M04_S00_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -91,56 +91,56 @@
         "M04_S09_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M04_S10_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M04_S11_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M04_S12_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M04_S13_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M04_S12_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M04_S13_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M04_S14_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M04_S15_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S00_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S01_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S02_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S03_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S04_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S05_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S06_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S07_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S08_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S09_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S10_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S11_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S12_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M05_S13_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S00_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S01_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S02_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S03_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S04_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S05_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S06_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S07_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S08_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S09_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S10_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S11_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S12_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M05_S13_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M05_S14_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M05_S15_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S00_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S01_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S02_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S03_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S04_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S05_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S06_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S07_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S08_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S09_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S10_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S11_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S12_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M06_S13_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S00_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S01_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S02_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S03_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S04_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S05_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S06_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S07_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S08_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S09_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S10_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S11_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S12_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M06_S13_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M06_S14_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M06_S15_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S00_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S01_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S02_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S03_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S04_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S05_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S06_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S07_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S08_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S09_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S10_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S11_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S12_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
-        "M07_S13_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S00_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S01_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S02_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S03_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S04_CONNECTIVITY": [ { "value": "1", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S05_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S06_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S07_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S08_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S09_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S10_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S11_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S12_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "M07_S13_CONNECTIVITY": [ { "value": "0", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M07_S14_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M07_S15_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
         "M08_S00_CONNECTIVITY": [ { "value": "1", "resolve_type": "user", "format": "long", "usage": "all" } ],
@@ -274,15 +274,15 @@
         "Component_Name": [ { "value": "bd_f1cc_rsw_0", "resolve_type": "user", "usage": "all" } ]
       },
       "model_parameters": {
-        "C_PAYLD_WIDTH": [ { "value": "154", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C_PAYLD_WIDTH": [ { "value": "158", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "K_MAX_INFO_WIDTH": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_S_PIPELINES": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_M_PIPELINES": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_S_LATENCY": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C_NUM_SI": [ { "value": "12", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C_NUM_MI": [ { "value": "5", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C_NUM_SI": [ { "value": "14", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "C_NUM_MI": [ { "value": "8", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_TESTING_MODE": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
-        "C_CONNECTIVITY": [ { "value": "0b111111111111111111111111111111111111111111111111111111111111", "resolve_type": "generated", "format": "bitString", "enabled": false, "usage": "all" } ]
+        "C_CONNECTIVITY": [ { "value": "0b0001111100011111000111110001111100011111000111110001111100011111000111111111111111111111000111110001111100011111", "resolve_type": "generated", "format": "bitString", "enabled": false, "usage": "all" } ]
       },
       "project_parameters": {
         "ARCHITECTURE": [ { "value": "artix7", "resolve_type": "generated", "usage": "all" } ],
@@ -312,16 +312,16 @@
       "ports": {
         "aclk": [ { "direction": "in" } ],
         "aclken": [ { "direction": "in", "driver_value": "1" } ],
-        "s_sc_send": [ { "direction": "in", "size_left": "59", "size_right": "0" } ],
-        "s_sc_req": [ { "direction": "in", "size_left": "59", "size_right": "0" } ],
-        "s_sc_info": [ { "direction": "in", "size_left": "59", "size_right": "0" } ],
-        "s_sc_payld": [ { "direction": "in", "size_left": "1847", "size_right": "0" } ],
-        "s_sc_recv": [ { "direction": "out", "size_left": "59", "size_right": "0" } ],
-        "m_sc_recv": [ { "direction": "in", "size_left": "59", "size_right": "0" } ],
-        "m_sc_send": [ { "direction": "out", "size_left": "59", "size_right": "0" } ],
-        "m_sc_req": [ { "direction": "out", "size_left": "59", "size_right": "0" } ],
-        "m_sc_info": [ { "direction": "out", "size_left": "59", "size_right": "0" } ],
-        "m_sc_payld": [ { "direction": "out", "size_left": "769", "size_right": "0" } ]
+        "s_sc_send": [ { "direction": "in", "size_left": "111", "size_right": "0" } ],
+        "s_sc_req": [ { "direction": "in", "size_left": "111", "size_right": "0" } ],
+        "s_sc_info": [ { "direction": "in", "size_left": "111", "size_right": "0" } ],
+        "s_sc_payld": [ { "direction": "in", "size_left": "2211", "size_right": "0" } ],
+        "s_sc_recv": [ { "direction": "out", "size_left": "111", "size_right": "0" } ],
+        "m_sc_recv": [ { "direction": "in", "size_left": "111", "size_right": "0" } ],
+        "m_sc_send": [ { "direction": "out", "size_left": "111", "size_right": "0" } ],
+        "m_sc_req": [ { "direction": "out", "size_left": "111", "size_right": "0" } ],
+        "m_sc_info": [ { "direction": "out", "size_left": "111", "size_right": "0" } ],
+        "m_sc_payld": [ { "direction": "out", "size_left": "1263", "size_right": "0" } ]
       },
       "interfaces": {
         "aclk": {
@@ -361,11 +361,11 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "4", "physical_right": "0" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "4", "physical_right": "0" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "4", "physical_right": "0" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "153", "physical_right": "0" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "4", "physical_right": "0" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "7", "physical_right": "0" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "7", "physical_right": "0" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "7", "physical_right": "0" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "157", "physical_right": "0" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "7", "physical_right": "0" } ]
           }
         },
         "M00_SC": {
@@ -373,11 +373,11 @@
           "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
           "mode": "master",
           "port_maps": {
-            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "11", "physical_right": "0" } ],
-            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "11", "physical_right": "0" } ],
-            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "11", "physical_right": "0" } ],
-            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "11", "physical_right": "0" } ],
-            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "153", "physical_right": "0" } ]
+            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "13", "physical_right": "0" } ],
+            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "13", "physical_right": "0" } ],
+            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "13", "physical_right": "0" } ],
+            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "13", "physical_right": "0" } ],
+            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "157", "physical_right": "0" } ]
           }
         },
         "S01_SC": {
@@ -388,11 +388,11 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "9", "physical_right": "5" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "9", "physical_right": "5" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "9", "physical_right": "5" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "307", "physical_right": "154" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "9", "physical_right": "5" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "15", "physical_right": "8" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "15", "physical_right": "8" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "15", "physical_right": "8" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "315", "physical_right": "158" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "15", "physical_right": "8" } ]
           }
         },
         "M01_SC": {
@@ -400,11 +400,11 @@
           "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
           "mode": "master",
           "port_maps": {
-            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "23", "physical_right": "12" } ],
-            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "23", "physical_right": "12" } ],
-            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "23", "physical_right": "12" } ],
-            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "23", "physical_right": "12" } ],
-            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "307", "physical_right": "154" } ]
+            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "27", "physical_right": "14" } ],
+            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "27", "physical_right": "14" } ],
+            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "27", "physical_right": "14" } ],
+            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "27", "physical_right": "14" } ],
+            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "315", "physical_right": "158" } ]
           }
         },
         "S02_SC": {
@@ -415,11 +415,11 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "14", "physical_right": "10" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "14", "physical_right": "10" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "14", "physical_right": "10" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "461", "physical_right": "308" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "14", "physical_right": "10" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "23", "physical_right": "16" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "23", "physical_right": "16" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "23", "physical_right": "16" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "473", "physical_right": "316" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "23", "physical_right": "16" } ]
           }
         },
         "M02_SC": {
@@ -427,11 +427,11 @@
           "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
           "mode": "master",
           "port_maps": {
-            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "35", "physical_right": "24" } ],
-            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "35", "physical_right": "24" } ],
-            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "35", "physical_right": "24" } ],
-            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "35", "physical_right": "24" } ],
-            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "461", "physical_right": "308" } ]
+            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "41", "physical_right": "28" } ],
+            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "41", "physical_right": "28" } ],
+            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "41", "physical_right": "28" } ],
+            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "41", "physical_right": "28" } ],
+            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "473", "physical_right": "316" } ]
           }
         },
         "S03_SC": {
@@ -442,11 +442,11 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "19", "physical_right": "15" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "19", "physical_right": "15" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "19", "physical_right": "15" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "615", "physical_right": "462" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "19", "physical_right": "15" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "31", "physical_right": "24" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "31", "physical_right": "24" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "31", "physical_right": "24" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "631", "physical_right": "474" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "31", "physical_right": "24" } ]
           }
         },
         "M03_SC": {
@@ -454,11 +454,11 @@
           "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
           "mode": "master",
           "port_maps": {
-            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "47", "physical_right": "36" } ],
-            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "47", "physical_right": "36" } ],
-            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "47", "physical_right": "36" } ],
-            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "47", "physical_right": "36" } ],
-            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "615", "physical_right": "462" } ]
+            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "55", "physical_right": "42" } ],
+            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "55", "physical_right": "42" } ],
+            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "55", "physical_right": "42" } ],
+            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "55", "physical_right": "42" } ],
+            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "631", "physical_right": "474" } ]
           }
         },
         "S04_SC": {
@@ -469,11 +469,11 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "24", "physical_right": "20" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "24", "physical_right": "20" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "24", "physical_right": "20" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "769", "physical_right": "616" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "24", "physical_right": "20" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "39", "physical_right": "32" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "39", "physical_right": "32" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "39", "physical_right": "32" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "789", "physical_right": "632" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "39", "physical_right": "32" } ]
           }
         },
         "M04_SC": {
@@ -481,11 +481,11 @@
           "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
           "mode": "master",
           "port_maps": {
-            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "59", "physical_right": "48" } ],
-            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "59", "physical_right": "48" } ],
-            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "59", "physical_right": "48" } ],
-            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "59", "physical_right": "48" } ],
-            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "769", "physical_right": "616" } ]
+            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "69", "physical_right": "56" } ],
+            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "69", "physical_right": "56" } ],
+            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "69", "physical_right": "56" } ],
+            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "69", "physical_right": "56" } ],
+            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "789", "physical_right": "632" } ]
           }
         },
         "S05_SC": {
@@ -496,11 +496,23 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "29", "physical_right": "25" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "29", "physical_right": "25" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "29", "physical_right": "25" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "923", "physical_right": "770" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "29", "physical_right": "25" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "47", "physical_right": "40" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "47", "physical_right": "40" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "47", "physical_right": "40" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "947", "physical_right": "790" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "47", "physical_right": "40" } ]
+          }
+        },
+        "M05_SC": {
+          "vlnv": "xilinx.com:interface:sc:1.0",
+          "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
+          "mode": "master",
+          "port_maps": {
+            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "83", "physical_right": "70" } ],
+            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "83", "physical_right": "70" } ],
+            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "83", "physical_right": "70" } ],
+            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "83", "physical_right": "70" } ],
+            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "947", "physical_right": "790" } ]
           }
         },
         "S06_SC": {
@@ -511,11 +523,23 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "34", "physical_right": "30" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "34", "physical_right": "30" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "34", "physical_right": "30" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1077", "physical_right": "924" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "34", "physical_right": "30" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "55", "physical_right": "48" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "55", "physical_right": "48" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "55", "physical_right": "48" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1105", "physical_right": "948" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "55", "physical_right": "48" } ]
+          }
+        },
+        "M06_SC": {
+          "vlnv": "xilinx.com:interface:sc:1.0",
+          "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
+          "mode": "master",
+          "port_maps": {
+            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "97", "physical_right": "84" } ],
+            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "97", "physical_right": "84" } ],
+            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "97", "physical_right": "84" } ],
+            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "97", "physical_right": "84" } ],
+            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "1105", "physical_right": "948" } ]
           }
         },
         "S07_SC": {
@@ -526,11 +550,23 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "39", "physical_right": "35" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "39", "physical_right": "35" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "39", "physical_right": "35" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1231", "physical_right": "1078" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "39", "physical_right": "35" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "63", "physical_right": "56" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "63", "physical_right": "56" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "63", "physical_right": "56" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1263", "physical_right": "1106" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "63", "physical_right": "56" } ]
+          }
+        },
+        "M07_SC": {
+          "vlnv": "xilinx.com:interface:sc:1.0",
+          "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
+          "mode": "master",
+          "port_maps": {
+            "RECV": [ { "physical_name": "m_sc_recv", "physical_left": "111", "physical_right": "98" } ],
+            "SEND": [ { "physical_name": "m_sc_send", "physical_left": "111", "physical_right": "98" } ],
+            "REQ": [ { "physical_name": "m_sc_req", "physical_left": "111", "physical_right": "98" } ],
+            "INFO": [ { "physical_name": "m_sc_info", "physical_left": "111", "physical_right": "98" } ],
+            "PAYLD": [ { "physical_name": "m_sc_payld", "physical_left": "1263", "physical_right": "1106" } ]
           }
         },
         "S08_SC": {
@@ -541,11 +577,11 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "44", "physical_right": "40" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "44", "physical_right": "40" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "44", "physical_right": "40" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1385", "physical_right": "1232" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "44", "physical_right": "40" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "71", "physical_right": "64" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "71", "physical_right": "64" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "71", "physical_right": "64" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1421", "physical_right": "1264" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "71", "physical_right": "64" } ]
           }
         },
         "S09_SC": {
@@ -556,11 +592,11 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "49", "physical_right": "45" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "49", "physical_right": "45" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "49", "physical_right": "45" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1539", "physical_right": "1386" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "49", "physical_right": "45" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "79", "physical_right": "72" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "79", "physical_right": "72" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "79", "physical_right": "72" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1579", "physical_right": "1422" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "79", "physical_right": "72" } ]
           }
         },
         "S10_SC": {
@@ -571,11 +607,11 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "54", "physical_right": "50" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "54", "physical_right": "50" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "54", "physical_right": "50" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1693", "physical_right": "1540" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "54", "physical_right": "50" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "87", "physical_right": "80" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "87", "physical_right": "80" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "87", "physical_right": "80" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1737", "physical_right": "1580" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "87", "physical_right": "80" } ]
           }
         },
         "S11_SC": {
@@ -586,15 +622,45 @@
             "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
-            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "59", "physical_right": "55" } ],
-            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "59", "physical_right": "55" } ],
-            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "59", "physical_right": "55" } ],
-            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1847", "physical_right": "1694" } ],
-            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "59", "physical_right": "55" } ]
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "95", "physical_right": "88" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "95", "physical_right": "88" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "95", "physical_right": "88" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "1895", "physical_right": "1738" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "95", "physical_right": "88" } ]
+          }
+        },
+        "S12_SC": {
+          "vlnv": "xilinx.com:interface:sc:1.0",
+          "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
+          "mode": "slave",
+          "parameters": {
+            "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
+          },
+          "port_maps": {
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "103", "physical_right": "96" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "103", "physical_right": "96" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "103", "physical_right": "96" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "2053", "physical_right": "1896" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "103", "physical_right": "96" } ]
+          }
+        },
+        "S13_SC": {
+          "vlnv": "xilinx.com:interface:sc:1.0",
+          "abstraction_type": "xilinx.com:interface:sc_rtl:1.0",
+          "mode": "slave",
+          "parameters": {
+            "BRIDGES": [ { "value": "M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
+          },
+          "port_maps": {
+            "SEND": [ { "physical_name": "s_sc_send", "physical_left": "111", "physical_right": "104" } ],
+            "REQ": [ { "physical_name": "s_sc_req", "physical_left": "111", "physical_right": "104" } ],
+            "INFO": [ { "physical_name": "s_sc_info", "physical_left": "111", "physical_right": "104" } ],
+            "PAYLD": [ { "physical_name": "s_sc_payld", "physical_left": "2211", "physical_right": "2054" } ],
+            "RECV": [ { "physical_name": "s_sc_recv", "physical_left": "111", "physical_right": "104" } ]
           }
         }
       }
     }
   },
-  "checksum": "1e9c7377"
+  "checksum": "9f175964"
 }

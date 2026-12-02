@@ -172,7 +172,13 @@ module led_blinker_sv (
   (* X_INTERFACE_IGNORE = "true" *)
   input wire [0:0] SFP2_MOD_ABS,
   (* X_INTERFACE_IGNORE = "true" *)
-  input wire [0:0] CS2000_LOCK
+  input wire [0:0] CS2000_LOCK,
+  (* X_INTERFACE_IGNORE = "true" *)
+  input wire bclk_0,
+  (* X_INTERFACE_IGNORE = "true" *)
+  input wire fsync_0,
+  (* X_INTERFACE_IGNORE = "true" *)
+  input wire [0:0] sdata_in_0
 );
 
   led_blinker inst (
@@ -235,7 +241,10 @@ module led_blinker_sv (
     .SFP2_TX_FLT(SFP2_TX_FLT),
     .SFP2_RX_LOS(SFP2_RX_LOS),
     .SFP2_MOD_ABS(SFP2_MOD_ABS),
-    .CS2000_LOCK(CS2000_LOCK)
+    .CS2000_LOCK(CS2000_LOCK),
+    .bclk_0(bclk_0),
+    .fsync_0(fsync_0),
+    .sdata_in_0(sdata_in_0)
   );
 
 endmodule

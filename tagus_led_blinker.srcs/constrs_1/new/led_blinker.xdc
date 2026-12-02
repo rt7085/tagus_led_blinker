@@ -35,7 +35,23 @@ set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 4 [current_design]
 # The clk_wiz_0 generates a clock in it clk_in1 pin automatically which causes a redefinition methodology critical warning
 #create_clock -period 10.000 -name clk -waveform {0.000 5.000} [get_ports clk]
 
+#create_clock -period 10.000 -name pcie_refclk -waveform {0.000 5.000} [get_ports pcie_rxp]
+
+# 1. PCIe Reference Clock (100 MHz) - verify port name matches your refclk port
 create_clock -period 10.000 -name pcie_refclk -waveform {0.000 5.000} [get_ports pcie_rxp]
+
+# 2. 12.288 MHz TDM Bit Clock (32-bit * 8 ch * 48 kHz)
+create_clock -period 81.380 -name tdm_bclk [get_ports bclk_0]
+
+# 3. Input delays for Frame Sync and Serial Data (launched on falling edge of bclk)
+set_input_delay -clock [get_clocks tdm_bclk] -clock_fall -min 2.0 [get_ports {fsync_0 sdata_in_0[*]}]
+set_input_delay -clock [get_clocks tdm_bclk] -clock_fall -max 10.0 [get_ports {fsync_0 sdata_in_0[*]}]
+ 
+# 4. Isolate the 3 asynchronous clock domains (PCIe, 100 MHz MicroBlaze/AXI, and TDM)
+set_clock_groups -asynchronous \
+  -group [get_clocks -include_generated_clocks pcie_refclk] \
+  -group [get_clocks -of_objects [get_pins led_blinker_i/microblaze_0/Clk]] \
+  -group [get_clocks tdm_bclk]
 
 #set_clock_groups -asynchronous -group [get_clocks clk_out2_led_blinker_clk_wiz_0] -group [get_clocks clk_pll_i]
 
@@ -145,6 +161,13 @@ set_property PULLTYPE PULLUP [get_ports {SFP2_RX_LOS[0]}]
 set_property PULLTYPE PULLUP [get_ports {SFP2_TX_FLT[0]}]
 
 
+set_property PACKAGE_PIN N13 [get_ports FMC_IIC_scl_io]
+set_property PACKAGE_PIN N14 [get_ports FMC_IIC_sda_io]
+set_property IOSTANDARD LVCMOS33 [get_ports FMC_IIC_scl_io]
+set_property IOSTANDARD LVCMOS33 [get_ports FMC_IIC_sda_io]
+set_property PACKAGE_PIN A16 [get_ports {CS2000_LOCK[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {CS2000_LOCK[0]}]
+
 set_property OFFCHIP_TERM NONE [get_ports EEPROM_IIC_0_scl_io]
 set_property OFFCHIP_TERM NONE [get_ports EEPROM_IIC_0_sda_io]
 set_property OFFCHIP_TERM NONE [get_ports FMC_IIC_scl_io]
@@ -159,9 +182,9 @@ set_property OFFCHIP_TERM NONE [get_ports SFP2_TX_DSBL[0]]
 set_property OFFCHIP_TERM NONE [get_ports rgb_led_tri_o[2]]
 set_property OFFCHIP_TERM NONE [get_ports rgb_led_tri_o[1]]
 set_property OFFCHIP_TERM NONE [get_ports rgb_led_tri_o[0]]
-set_property PACKAGE_PIN N13 [get_ports FMC_IIC_scl_io]
-set_property PACKAGE_PIN N14 [get_ports FMC_IIC_sda_io]
-set_property IOSTANDARD LVCMOS33 [get_ports FMC_IIC_scl_io]
-set_property IOSTANDARD LVCMOS33 [get_ports FMC_IIC_sda_io]
-set_property PACKAGE_PIN A16 [get_ports {CS2000_LOCK[0]}]
-set_property IOSTANDARD LVCMOS33 [get_ports {CS2000_LOCK[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports bclk_0]
+set_property PACKAGE_PIN D17 [get_ports bclk_0]
+set_property PACKAGE_PIN D19 [get_ports {sdata_in_0[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {sdata_in_0[0]}]
+set_property PACKAGE_PIN E19 [get_ports fsync_0]
+set_property IOSTANDARD LVCMOS33 [get_ports fsync_0]

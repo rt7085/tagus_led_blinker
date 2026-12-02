@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-//Date        : Thu Nov 26 20:15:04 2026
+//Date        : Tue Dec  1 21:04:18 2026
 //Host        : capybara running 64-bit Ubuntu 24.04.5 LTS
 //Command     : generate_target led_blinker.bd
 //Design      : led_blinker
@@ -16,7 +16,7 @@ May need to move SDRAM to its own SMC in the future
 MIG7 Sys clock must be connected to 100 MHz clock directly for low jitter 
 But that causes ll sort of other contraint problems
 Must connect M_AXI_LITE port for Config BAR detection by XDMA driver */
-(* CORE_GENERATION_INFO = "led_blinker,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=led_blinker,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=30,numReposBlks=29,numNonXlnxBlks=0,numHierBlks=1,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=4,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_clkrst_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=4,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_mb_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=2,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_mb_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_bram_cntlr_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=2,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=7,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_clkrst_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_xdma_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=2,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "led_blinker.hwdef" *) 
+(* CORE_GENERATION_INFO = "led_blinker,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=led_blinker,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=32,numReposBlks=31,numNonXlnxBlks=0,numHierBlks=1,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=1,numPkgbdBlks=0,bdsource=USER,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=4,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_clkrst_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=4,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_mb_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=2,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_mb_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_bram_cntlr_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=2,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=7,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_clkrst_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_board_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_xdma_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=1,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"da_axi4_cnt\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"=2,da_axi4_cnt=3,da_clkrst_cnt=3,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "led_blinker.hwdef" *) 
 module led_blinker
    (CS2000_LOCK,
     EEPROM_IIC_0_scl_i,
@@ -51,6 +51,7 @@ module led_blinker
     SFP2_RX_LOS,
     SFP2_TX_DSBL,
     SFP2_TX_FLT,
+    bclk_0,
     clk,
     ddr3_sdram_addr,
     ddr3_sdram_ba,
@@ -67,6 +68,7 @@ module led_blinker
     ddr3_sdram_ras_n,
     ddr3_sdram_reset_n,
     ddr3_sdram_we_n,
+    fsync_0,
     pcie_perstn,
     pcie_refclk_clk_n,
     pcie_refclk_clk_p,
@@ -76,6 +78,7 @@ module led_blinker
     pcie_txp,
     reset,
     rgb_led_tri_o,
+    sdata_in_0,
     usb_uart_rxd,
     usb_uart_txd);
   input [0:0]CS2000_LOCK;
@@ -111,6 +114,7 @@ module led_blinker
   input [0:0]SFP2_RX_LOS;
   output [0:0]SFP2_TX_DSBL;
   input [0:0]SFP2_TX_FLT;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.BCLK_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.BCLK_0, CLK_DOMAIN led_blinker_bclk_0, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input bclk_0;
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK, CLK_DOMAIN led_blinker_clk, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input clk;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 ddr3_sdram ADDR" *) (* X_INTERFACE_MODE = "Master" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME ddr3_sdram, AXI_ARBITRATION_SCHEME TDM, BURST_LENGTH 8, CAN_DEBUG false, CAS_LATENCY 11, CAS_WRITE_LATENCY 11, CS_ENABLED true, DATA_MASK_ENABLED true, DATA_WIDTH 8, MEMORY_TYPE COMPONENTS, MEM_ADDR_MAP ROW_COLUMN_BANK, SLOT Single, TIMEPERIOD_PS 1250" *) output [13:0]ddr3_sdram_addr;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 ddr3_sdram BA" *) output [2:0]ddr3_sdram_ba;
@@ -127,6 +131,7 @@ module led_blinker
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 ddr3_sdram RAS_N" *) output ddr3_sdram_ras_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 ddr3_sdram RESET_N" *) output ddr3_sdram_reset_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 ddr3_sdram WE_N" *) output ddr3_sdram_we_n;
+  input fsync_0;
   (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.PCIE_PERSTN RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.PCIE_PERSTN, INSERT_VIP 0, POLARITY ACTIVE_LOW" *) input pcie_perstn;
   (* X_INTERFACE_INFO = "xilinx.com:interface:diff_clock:1.0 pcie_refclk CLK_N" *) (* X_INTERFACE_MODE = "Slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME pcie_refclk, CAN_DEBUG false, FREQ_HZ 100000000" *) input pcie_refclk_clk_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:diff_clock:1.0 pcie_refclk CLK_P" *) input pcie_refclk_clk_p;
@@ -136,6 +141,7 @@ module led_blinker
   (* X_INTERFACE_INFO = "xilinx.com:interface:pcie_7x_mgt:1.0 pcie txp" *) output pcie_txp;
   (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.RESET RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.RESET, INSERT_VIP 0, POLARITY ACTIVE_HIGH" *) input reset;
   (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 rgb_led TRI_O" *) (* X_INTERFACE_MODE = "Master" *) output [2:0]rgb_led_tri_o;
+  input [0:0]sdata_in_0;
   (* X_INTERFACE_INFO = "xilinx.com:interface:uart:1.0 usb_uart RxD" *) (* X_INTERFACE_MODE = "Master" *) input usb_uart_rxd;
   (* X_INTERFACE_INFO = "xilinx.com:interface:uart:1.0 usb_uart TxD" *) output usb_uart_txd;
 
@@ -186,6 +192,64 @@ module led_blinker
   wire axi_bram_ctrl_0_BRAM_PORTB_EN;
   wire axi_bram_ctrl_0_BRAM_PORTB_RST;
   wire [3:0]axi_bram_ctrl_0_BRAM_PORTB_WE;
+  wire [31:0]axi_dma_0_M_AXI_MM2S_ARADDR;
+  wire [1:0]axi_dma_0_M_AXI_MM2S_ARBURST;
+  wire [3:0]axi_dma_0_M_AXI_MM2S_ARCACHE;
+  wire [7:0]axi_dma_0_M_AXI_MM2S_ARLEN;
+  wire [2:0]axi_dma_0_M_AXI_MM2S_ARPROT;
+  wire axi_dma_0_M_AXI_MM2S_ARREADY;
+  wire [2:0]axi_dma_0_M_AXI_MM2S_ARSIZE;
+  wire axi_dma_0_M_AXI_MM2S_ARVALID;
+  wire [31:0]axi_dma_0_M_AXI_MM2S_RDATA;
+  wire axi_dma_0_M_AXI_MM2S_RLAST;
+  wire axi_dma_0_M_AXI_MM2S_RREADY;
+  wire [1:0]axi_dma_0_M_AXI_MM2S_RRESP;
+  wire axi_dma_0_M_AXI_MM2S_RVALID;
+  wire [31:0]axi_dma_0_M_AXI_S2MM_AWADDR;
+  wire [1:0]axi_dma_0_M_AXI_S2MM_AWBURST;
+  wire [3:0]axi_dma_0_M_AXI_S2MM_AWCACHE;
+  wire [7:0]axi_dma_0_M_AXI_S2MM_AWLEN;
+  wire [2:0]axi_dma_0_M_AXI_S2MM_AWPROT;
+  wire axi_dma_0_M_AXI_S2MM_AWREADY;
+  wire [2:0]axi_dma_0_M_AXI_S2MM_AWSIZE;
+  wire axi_dma_0_M_AXI_S2MM_AWVALID;
+  wire axi_dma_0_M_AXI_S2MM_BREADY;
+  wire [1:0]axi_dma_0_M_AXI_S2MM_BRESP;
+  wire axi_dma_0_M_AXI_S2MM_BVALID;
+  wire [31:0]axi_dma_0_M_AXI_S2MM_WDATA;
+  wire axi_dma_0_M_AXI_S2MM_WLAST;
+  wire axi_dma_0_M_AXI_S2MM_WREADY;
+  wire [3:0]axi_dma_0_M_AXI_S2MM_WSTRB;
+  wire axi_dma_0_M_AXI_S2MM_WVALID;
+  wire [31:0]axi_dma_0_M_AXI_SG_ARADDR;
+  wire [1:0]axi_dma_0_M_AXI_SG_ARBURST;
+  wire [3:0]axi_dma_0_M_AXI_SG_ARCACHE;
+  wire [7:0]axi_dma_0_M_AXI_SG_ARLEN;
+  wire [2:0]axi_dma_0_M_AXI_SG_ARPROT;
+  wire axi_dma_0_M_AXI_SG_ARREADY;
+  wire [2:0]axi_dma_0_M_AXI_SG_ARSIZE;
+  wire axi_dma_0_M_AXI_SG_ARVALID;
+  wire [31:0]axi_dma_0_M_AXI_SG_AWADDR;
+  wire [1:0]axi_dma_0_M_AXI_SG_AWBURST;
+  wire [3:0]axi_dma_0_M_AXI_SG_AWCACHE;
+  wire [7:0]axi_dma_0_M_AXI_SG_AWLEN;
+  wire [2:0]axi_dma_0_M_AXI_SG_AWPROT;
+  wire axi_dma_0_M_AXI_SG_AWREADY;
+  wire [2:0]axi_dma_0_M_AXI_SG_AWSIZE;
+  wire axi_dma_0_M_AXI_SG_AWVALID;
+  wire axi_dma_0_M_AXI_SG_BREADY;
+  wire [1:0]axi_dma_0_M_AXI_SG_BRESP;
+  wire axi_dma_0_M_AXI_SG_BVALID;
+  wire [31:0]axi_dma_0_M_AXI_SG_RDATA;
+  wire axi_dma_0_M_AXI_SG_RLAST;
+  wire axi_dma_0_M_AXI_SG_RREADY;
+  wire [1:0]axi_dma_0_M_AXI_SG_RRESP;
+  wire axi_dma_0_M_AXI_SG_RVALID;
+  wire [31:0]axi_dma_0_M_AXI_SG_WDATA;
+  wire axi_dma_0_M_AXI_SG_WLAST;
+  wire axi_dma_0_M_AXI_SG_WREADY;
+  wire [3:0]axi_dma_0_M_AXI_SG_WSTRB;
+  wire axi_dma_0_M_AXI_SG_WVALID;
   wire [1:0]axi_gpio_1_gpio_io_o;
   wire axi_intc_0_interrupt_INTERRUPT;
   wire [8:0]axi_smc_M00_AXI_ARADDR;
@@ -422,8 +486,44 @@ module led_blinker
   wire axi_smc_M11_AXI_WREADY;
   wire [3:0]axi_smc_M11_AXI_WSTRB;
   wire axi_smc_M11_AXI_WVALID;
+  wire [6:0]axi_smc_M12_AXI_ARADDR;
+  wire [2:0]axi_smc_M12_AXI_ARPROT;
+  wire axi_smc_M12_AXI_ARREADY;
+  wire axi_smc_M12_AXI_ARVALID;
+  wire [6:0]axi_smc_M12_AXI_AWADDR;
+  wire [2:0]axi_smc_M12_AXI_AWPROT;
+  wire axi_smc_M12_AXI_AWREADY;
+  wire axi_smc_M12_AXI_AWVALID;
+  wire axi_smc_M12_AXI_BREADY;
+  wire [1:0]axi_smc_M12_AXI_BRESP;
+  wire axi_smc_M12_AXI_BVALID;
+  wire [31:0]axi_smc_M12_AXI_RDATA;
+  wire axi_smc_M12_AXI_RREADY;
+  wire [1:0]axi_smc_M12_AXI_RRESP;
+  wire axi_smc_M12_AXI_RVALID;
+  wire [31:0]axi_smc_M12_AXI_WDATA;
+  wire axi_smc_M12_AXI_WREADY;
+  wire [3:0]axi_smc_M12_AXI_WSTRB;
+  wire axi_smc_M12_AXI_WVALID;
+  wire [9:0]axi_smc_M13_AXI_ARADDR;
+  wire axi_smc_M13_AXI_ARREADY;
+  wire axi_smc_M13_AXI_ARVALID;
+  wire [9:0]axi_smc_M13_AXI_AWADDR;
+  wire axi_smc_M13_AXI_AWREADY;
+  wire axi_smc_M13_AXI_AWVALID;
+  wire axi_smc_M13_AXI_BREADY;
+  wire [1:0]axi_smc_M13_AXI_BRESP;
+  wire axi_smc_M13_AXI_BVALID;
+  wire [31:0]axi_smc_M13_AXI_RDATA;
+  wire axi_smc_M13_AXI_RREADY;
+  wire [1:0]axi_smc_M13_AXI_RRESP;
+  wire axi_smc_M13_AXI_RVALID;
+  wire [31:0]axi_smc_M13_AXI_WDATA;
+  wire axi_smc_M13_AXI_WREADY;
+  wire axi_smc_M13_AXI_WVALID;
   wire axi_timer_0_interrupt;
   wire axi_uartlite_0_interrupt;
+  wire bclk_0;
   wire clk;
   wire clk_wiz_clk_out2;
   wire clk_wiz_locked;
@@ -442,6 +542,7 @@ module led_blinker
   wire ddr3_sdram_ras_n;
   wire ddr3_sdram_reset_n;
   wire ddr3_sdram_we_n;
+  wire fsync_0;
   wire [1:0]ilconcat_0_dout;
   wire [6:0]ilconcat_1_dout;
   wire mdm_1_debug_sys_rst;
@@ -557,6 +658,11 @@ module led_blinker
   wire rst_clk_wiz_100M_mb_reset;
   wire [0:0]rst_clk_wiz_100M_peripheral_aresetn;
   wire [0:0]rst_mig_7series_0_100M_peripheral_aresetn;
+  wire [0:0]sdata_in_0;
+  wire [31:0]tdm_rx_slave_0_m_axis_TDATA;
+  wire tdm_rx_slave_0_m_axis_TLAST;
+  wire tdm_rx_slave_0_m_axis_TREADY;
+  wire tdm_rx_slave_0_m_axis_TVALID;
   wire usb_uart_rxd;
   wire usb_uart_txd;
   wire [0:0]util_ds_buf_IBUF_OUT;
@@ -684,6 +790,97 @@ module led_blinker
         .rstb(axi_bram_ctrl_0_BRAM_PORTB_RST),
         .wea(axi_bram_ctrl_0_BRAM_PORTA_WE),
         .web(axi_bram_ctrl_0_BRAM_PORTB_WE));
+  led_blinker_axi_dma_0_0 axi_dma_0
+       (.axi_resetn(rst_clk_wiz_100M_peripheral_aresetn),
+        .m_axi_mm2s_aclk(microblaze_0_Clk),
+        .m_axi_mm2s_araddr(axi_dma_0_M_AXI_MM2S_ARADDR),
+        .m_axi_mm2s_arburst(axi_dma_0_M_AXI_MM2S_ARBURST),
+        .m_axi_mm2s_arcache(axi_dma_0_M_AXI_MM2S_ARCACHE),
+        .m_axi_mm2s_arlen(axi_dma_0_M_AXI_MM2S_ARLEN),
+        .m_axi_mm2s_arprot(axi_dma_0_M_AXI_MM2S_ARPROT),
+        .m_axi_mm2s_arready(axi_dma_0_M_AXI_MM2S_ARREADY),
+        .m_axi_mm2s_arsize(axi_dma_0_M_AXI_MM2S_ARSIZE),
+        .m_axi_mm2s_arvalid(axi_dma_0_M_AXI_MM2S_ARVALID),
+        .m_axi_mm2s_rdata(axi_dma_0_M_AXI_MM2S_RDATA),
+        .m_axi_mm2s_rlast(axi_dma_0_M_AXI_MM2S_RLAST),
+        .m_axi_mm2s_rready(axi_dma_0_M_AXI_MM2S_RREADY),
+        .m_axi_mm2s_rresp(axi_dma_0_M_AXI_MM2S_RRESP),
+        .m_axi_mm2s_rvalid(axi_dma_0_M_AXI_MM2S_RVALID),
+        .m_axi_s2mm_aclk(microblaze_0_Clk),
+        .m_axi_s2mm_awaddr(axi_dma_0_M_AXI_S2MM_AWADDR),
+        .m_axi_s2mm_awburst(axi_dma_0_M_AXI_S2MM_AWBURST),
+        .m_axi_s2mm_awcache(axi_dma_0_M_AXI_S2MM_AWCACHE),
+        .m_axi_s2mm_awlen(axi_dma_0_M_AXI_S2MM_AWLEN),
+        .m_axi_s2mm_awprot(axi_dma_0_M_AXI_S2MM_AWPROT),
+        .m_axi_s2mm_awready(axi_dma_0_M_AXI_S2MM_AWREADY),
+        .m_axi_s2mm_awsize(axi_dma_0_M_AXI_S2MM_AWSIZE),
+        .m_axi_s2mm_awvalid(axi_dma_0_M_AXI_S2MM_AWVALID),
+        .m_axi_s2mm_bready(axi_dma_0_M_AXI_S2MM_BREADY),
+        .m_axi_s2mm_bresp(axi_dma_0_M_AXI_S2MM_BRESP),
+        .m_axi_s2mm_bvalid(axi_dma_0_M_AXI_S2MM_BVALID),
+        .m_axi_s2mm_wdata(axi_dma_0_M_AXI_S2MM_WDATA),
+        .m_axi_s2mm_wlast(axi_dma_0_M_AXI_S2MM_WLAST),
+        .m_axi_s2mm_wready(axi_dma_0_M_AXI_S2MM_WREADY),
+        .m_axi_s2mm_wstrb(axi_dma_0_M_AXI_S2MM_WSTRB),
+        .m_axi_s2mm_wvalid(axi_dma_0_M_AXI_S2MM_WVALID),
+        .m_axi_sg_aclk(microblaze_0_Clk),
+        .m_axi_sg_araddr(axi_dma_0_M_AXI_SG_ARADDR),
+        .m_axi_sg_arburst(axi_dma_0_M_AXI_SG_ARBURST),
+        .m_axi_sg_arcache(axi_dma_0_M_AXI_SG_ARCACHE),
+        .m_axi_sg_arlen(axi_dma_0_M_AXI_SG_ARLEN),
+        .m_axi_sg_arprot(axi_dma_0_M_AXI_SG_ARPROT),
+        .m_axi_sg_arready(axi_dma_0_M_AXI_SG_ARREADY),
+        .m_axi_sg_arsize(axi_dma_0_M_AXI_SG_ARSIZE),
+        .m_axi_sg_arvalid(axi_dma_0_M_AXI_SG_ARVALID),
+        .m_axi_sg_awaddr(axi_dma_0_M_AXI_SG_AWADDR),
+        .m_axi_sg_awburst(axi_dma_0_M_AXI_SG_AWBURST),
+        .m_axi_sg_awcache(axi_dma_0_M_AXI_SG_AWCACHE),
+        .m_axi_sg_awlen(axi_dma_0_M_AXI_SG_AWLEN),
+        .m_axi_sg_awprot(axi_dma_0_M_AXI_SG_AWPROT),
+        .m_axi_sg_awready(axi_dma_0_M_AXI_SG_AWREADY),
+        .m_axi_sg_awsize(axi_dma_0_M_AXI_SG_AWSIZE),
+        .m_axi_sg_awvalid(axi_dma_0_M_AXI_SG_AWVALID),
+        .m_axi_sg_bready(axi_dma_0_M_AXI_SG_BREADY),
+        .m_axi_sg_bresp(axi_dma_0_M_AXI_SG_BRESP),
+        .m_axi_sg_bvalid(axi_dma_0_M_AXI_SG_BVALID),
+        .m_axi_sg_rdata(axi_dma_0_M_AXI_SG_RDATA),
+        .m_axi_sg_rlast(axi_dma_0_M_AXI_SG_RLAST),
+        .m_axi_sg_rready(axi_dma_0_M_AXI_SG_RREADY),
+        .m_axi_sg_rresp(axi_dma_0_M_AXI_SG_RRESP),
+        .m_axi_sg_rvalid(axi_dma_0_M_AXI_SG_RVALID),
+        .m_axi_sg_wdata(axi_dma_0_M_AXI_SG_WDATA),
+        .m_axi_sg_wlast(axi_dma_0_M_AXI_SG_WLAST),
+        .m_axi_sg_wready(axi_dma_0_M_AXI_SG_WREADY),
+        .m_axi_sg_wstrb(axi_dma_0_M_AXI_SG_WSTRB),
+        .m_axi_sg_wvalid(axi_dma_0_M_AXI_SG_WVALID),
+        .m_axis_mm2s_cntrl_tready(1'b1),
+        .m_axis_mm2s_tready(1'b1),
+        .s_axi_lite_aclk(microblaze_0_Clk),
+        .s_axi_lite_araddr(axi_smc_M13_AXI_ARADDR),
+        .s_axi_lite_arready(axi_smc_M13_AXI_ARREADY),
+        .s_axi_lite_arvalid(axi_smc_M13_AXI_ARVALID),
+        .s_axi_lite_awaddr(axi_smc_M13_AXI_AWADDR),
+        .s_axi_lite_awready(axi_smc_M13_AXI_AWREADY),
+        .s_axi_lite_awvalid(axi_smc_M13_AXI_AWVALID),
+        .s_axi_lite_bready(axi_smc_M13_AXI_BREADY),
+        .s_axi_lite_bresp(axi_smc_M13_AXI_BRESP),
+        .s_axi_lite_bvalid(axi_smc_M13_AXI_BVALID),
+        .s_axi_lite_rdata(axi_smc_M13_AXI_RDATA),
+        .s_axi_lite_rready(axi_smc_M13_AXI_RREADY),
+        .s_axi_lite_rresp(axi_smc_M13_AXI_RRESP),
+        .s_axi_lite_rvalid(axi_smc_M13_AXI_RVALID),
+        .s_axi_lite_wdata(axi_smc_M13_AXI_WDATA),
+        .s_axi_lite_wready(axi_smc_M13_AXI_WREADY),
+        .s_axi_lite_wvalid(axi_smc_M13_AXI_WVALID),
+        .s_axis_s2mm_sts_tdata({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .s_axis_s2mm_sts_tkeep({1'b1,1'b1,1'b1,1'b1}),
+        .s_axis_s2mm_sts_tlast(1'b0),
+        .s_axis_s2mm_sts_tvalid(1'b0),
+        .s_axis_s2mm_tdata(tdm_rx_slave_0_m_axis_TDATA),
+        .s_axis_s2mm_tkeep({1'b1,1'b1,1'b1,1'b1}),
+        .s_axis_s2mm_tlast(tdm_rx_slave_0_m_axis_TLAST),
+        .s_axis_s2mm_tready(tdm_rx_slave_0_m_axis_TREADY),
+        .s_axis_s2mm_tvalid(tdm_rx_slave_0_m_axis_TVALID));
   led_blinker_axi_gpio_0_0 axi_gpio_0
        (.gpio2_io_i(xdma_0_user_lnk_up),
         .gpio_io_o(rgb_led_tri_o),
@@ -1089,6 +1286,41 @@ module led_blinker
         .M11_AXI_wready(axi_smc_M11_AXI_WREADY),
         .M11_AXI_wstrb(axi_smc_M11_AXI_WSTRB),
         .M11_AXI_wvalid(axi_smc_M11_AXI_WVALID),
+        .M12_AXI_araddr(axi_smc_M12_AXI_ARADDR),
+        .M12_AXI_arprot(axi_smc_M12_AXI_ARPROT),
+        .M12_AXI_arready(axi_smc_M12_AXI_ARREADY),
+        .M12_AXI_arvalid(axi_smc_M12_AXI_ARVALID),
+        .M12_AXI_awaddr(axi_smc_M12_AXI_AWADDR),
+        .M12_AXI_awprot(axi_smc_M12_AXI_AWPROT),
+        .M12_AXI_awready(axi_smc_M12_AXI_AWREADY),
+        .M12_AXI_awvalid(axi_smc_M12_AXI_AWVALID),
+        .M12_AXI_bready(axi_smc_M12_AXI_BREADY),
+        .M12_AXI_bresp(axi_smc_M12_AXI_BRESP),
+        .M12_AXI_bvalid(axi_smc_M12_AXI_BVALID),
+        .M12_AXI_rdata(axi_smc_M12_AXI_RDATA),
+        .M12_AXI_rready(axi_smc_M12_AXI_RREADY),
+        .M12_AXI_rresp(axi_smc_M12_AXI_RRESP),
+        .M12_AXI_rvalid(axi_smc_M12_AXI_RVALID),
+        .M12_AXI_wdata(axi_smc_M12_AXI_WDATA),
+        .M12_AXI_wready(axi_smc_M12_AXI_WREADY),
+        .M12_AXI_wstrb(axi_smc_M12_AXI_WSTRB),
+        .M12_AXI_wvalid(axi_smc_M12_AXI_WVALID),
+        .M13_AXI_araddr(axi_smc_M13_AXI_ARADDR),
+        .M13_AXI_arready(axi_smc_M13_AXI_ARREADY),
+        .M13_AXI_arvalid(axi_smc_M13_AXI_ARVALID),
+        .M13_AXI_awaddr(axi_smc_M13_AXI_AWADDR),
+        .M13_AXI_awready(axi_smc_M13_AXI_AWREADY),
+        .M13_AXI_awvalid(axi_smc_M13_AXI_AWVALID),
+        .M13_AXI_bready(axi_smc_M13_AXI_BREADY),
+        .M13_AXI_bresp(axi_smc_M13_AXI_BRESP),
+        .M13_AXI_bvalid(axi_smc_M13_AXI_BVALID),
+        .M13_AXI_rdata(axi_smc_M13_AXI_RDATA),
+        .M13_AXI_rready(axi_smc_M13_AXI_RREADY),
+        .M13_AXI_rresp(axi_smc_M13_AXI_RRESP),
+        .M13_AXI_rvalid(axi_smc_M13_AXI_RVALID),
+        .M13_AXI_wdata(axi_smc_M13_AXI_WDATA),
+        .M13_AXI_wready(axi_smc_M13_AXI_WREADY),
+        .M13_AXI_wvalid(axi_smc_M13_AXI_WVALID),
         .S00_AXI_araddr(microblaze_0_M_AXI_DP_ARADDR),
         .S00_AXI_arprot(microblaze_0_M_AXI_DP_ARPROT),
         .S00_AXI_arready(microblaze_0_M_AXI_DP_ARREADY),
@@ -1212,6 +1444,72 @@ module led_blinker
         .S04_AXI_wready(xdma_0_M_AXI_LITE_WREADY),
         .S04_AXI_wstrb(xdma_0_M_AXI_LITE_WSTRB),
         .S04_AXI_wvalid(xdma_0_M_AXI_LITE_WVALID),
+        .S05_AXI_araddr(axi_dma_0_M_AXI_SG_ARADDR),
+        .S05_AXI_arburst(axi_dma_0_M_AXI_SG_ARBURST),
+        .S05_AXI_arcache(axi_dma_0_M_AXI_SG_ARCACHE),
+        .S05_AXI_arlen(axi_dma_0_M_AXI_SG_ARLEN),
+        .S05_AXI_arlock(1'b0),
+        .S05_AXI_arprot(axi_dma_0_M_AXI_SG_ARPROT),
+        .S05_AXI_arqos({1'b0,1'b0,1'b0,1'b0}),
+        .S05_AXI_arready(axi_dma_0_M_AXI_SG_ARREADY),
+        .S05_AXI_arsize(axi_dma_0_M_AXI_SG_ARSIZE),
+        .S05_AXI_arvalid(axi_dma_0_M_AXI_SG_ARVALID),
+        .S05_AXI_awaddr(axi_dma_0_M_AXI_SG_AWADDR),
+        .S05_AXI_awburst(axi_dma_0_M_AXI_SG_AWBURST),
+        .S05_AXI_awcache(axi_dma_0_M_AXI_SG_AWCACHE),
+        .S05_AXI_awlen(axi_dma_0_M_AXI_SG_AWLEN),
+        .S05_AXI_awlock(1'b0),
+        .S05_AXI_awprot(axi_dma_0_M_AXI_SG_AWPROT),
+        .S05_AXI_awqos({1'b0,1'b0,1'b0,1'b0}),
+        .S05_AXI_awready(axi_dma_0_M_AXI_SG_AWREADY),
+        .S05_AXI_awsize(axi_dma_0_M_AXI_SG_AWSIZE),
+        .S05_AXI_awvalid(axi_dma_0_M_AXI_SG_AWVALID),
+        .S05_AXI_bready(axi_dma_0_M_AXI_SG_BREADY),
+        .S05_AXI_bresp(axi_dma_0_M_AXI_SG_BRESP),
+        .S05_AXI_bvalid(axi_dma_0_M_AXI_SG_BVALID),
+        .S05_AXI_rdata(axi_dma_0_M_AXI_SG_RDATA),
+        .S05_AXI_rlast(axi_dma_0_M_AXI_SG_RLAST),
+        .S05_AXI_rready(axi_dma_0_M_AXI_SG_RREADY),
+        .S05_AXI_rresp(axi_dma_0_M_AXI_SG_RRESP),
+        .S05_AXI_rvalid(axi_dma_0_M_AXI_SG_RVALID),
+        .S05_AXI_wdata(axi_dma_0_M_AXI_SG_WDATA),
+        .S05_AXI_wlast(axi_dma_0_M_AXI_SG_WLAST),
+        .S05_AXI_wready(axi_dma_0_M_AXI_SG_WREADY),
+        .S05_AXI_wstrb(axi_dma_0_M_AXI_SG_WSTRB),
+        .S05_AXI_wvalid(axi_dma_0_M_AXI_SG_WVALID),
+        .S06_AXI_araddr(axi_dma_0_M_AXI_MM2S_ARADDR),
+        .S06_AXI_arburst(axi_dma_0_M_AXI_MM2S_ARBURST),
+        .S06_AXI_arcache(axi_dma_0_M_AXI_MM2S_ARCACHE),
+        .S06_AXI_arlen(axi_dma_0_M_AXI_MM2S_ARLEN),
+        .S06_AXI_arlock(1'b0),
+        .S06_AXI_arprot(axi_dma_0_M_AXI_MM2S_ARPROT),
+        .S06_AXI_arqos({1'b0,1'b0,1'b0,1'b0}),
+        .S06_AXI_arready(axi_dma_0_M_AXI_MM2S_ARREADY),
+        .S06_AXI_arsize(axi_dma_0_M_AXI_MM2S_ARSIZE),
+        .S06_AXI_arvalid(axi_dma_0_M_AXI_MM2S_ARVALID),
+        .S06_AXI_rdata(axi_dma_0_M_AXI_MM2S_RDATA),
+        .S06_AXI_rlast(axi_dma_0_M_AXI_MM2S_RLAST),
+        .S06_AXI_rready(axi_dma_0_M_AXI_MM2S_RREADY),
+        .S06_AXI_rresp(axi_dma_0_M_AXI_MM2S_RRESP),
+        .S06_AXI_rvalid(axi_dma_0_M_AXI_MM2S_RVALID),
+        .S07_AXI_awaddr(axi_dma_0_M_AXI_S2MM_AWADDR),
+        .S07_AXI_awburst(axi_dma_0_M_AXI_S2MM_AWBURST),
+        .S07_AXI_awcache(axi_dma_0_M_AXI_S2MM_AWCACHE),
+        .S07_AXI_awlen(axi_dma_0_M_AXI_S2MM_AWLEN),
+        .S07_AXI_awlock(1'b0),
+        .S07_AXI_awprot(axi_dma_0_M_AXI_S2MM_AWPROT),
+        .S07_AXI_awqos({1'b0,1'b0,1'b0,1'b0}),
+        .S07_AXI_awready(axi_dma_0_M_AXI_S2MM_AWREADY),
+        .S07_AXI_awsize(axi_dma_0_M_AXI_S2MM_AWSIZE),
+        .S07_AXI_awvalid(axi_dma_0_M_AXI_S2MM_AWVALID),
+        .S07_AXI_bready(axi_dma_0_M_AXI_S2MM_BREADY),
+        .S07_AXI_bresp(axi_dma_0_M_AXI_S2MM_BRESP),
+        .S07_AXI_bvalid(axi_dma_0_M_AXI_S2MM_BVALID),
+        .S07_AXI_wdata(axi_dma_0_M_AXI_S2MM_WDATA),
+        .S07_AXI_wlast(axi_dma_0_M_AXI_S2MM_WLAST),
+        .S07_AXI_wready(axi_dma_0_M_AXI_S2MM_WREADY),
+        .S07_AXI_wstrb(axi_dma_0_M_AXI_S2MM_WSTRB),
+        .S07_AXI_wvalid(axi_dma_0_M_AXI_S2MM_WVALID),
         .aclk(microblaze_0_Clk),
         .aclk1(mig_7series_0_ui_clk),
         .aclk2(xdma_0_axi_aclk),
@@ -1509,6 +1807,37 @@ module led_blinker
         .mb_debug_sys_rst(1'b0),
         .peripheral_aresetn(rst_mig_7series_0_100M_peripheral_aresetn),
         .slowest_sync_clk(mig_7series_0_ui_clk));
+  led_blinker_tdm_rx_slave_0_0 tdm_rx_slave_0
+       (.bclk(bclk_0),
+        .fsync(fsync_0),
+        .m_axis_aclk(microblaze_0_Clk),
+        .m_axis_aresetn(rst_clk_wiz_100M_peripheral_aresetn),
+        .m_axis_tdata(tdm_rx_slave_0_m_axis_TDATA),
+        .m_axis_tlast(tdm_rx_slave_0_m_axis_TLAST),
+        .m_axis_tready(tdm_rx_slave_0_m_axis_TREADY),
+        .m_axis_tvalid(tdm_rx_slave_0_m_axis_TVALID),
+        .s_axi_aclk(microblaze_0_Clk),
+        .s_axi_araddr(axi_smc_M12_AXI_ARADDR),
+        .s_axi_aresetn(rst_clk_wiz_100M_peripheral_aresetn),
+        .s_axi_arprot(axi_smc_M12_AXI_ARPROT),
+        .s_axi_arready(axi_smc_M12_AXI_ARREADY),
+        .s_axi_arvalid(axi_smc_M12_AXI_ARVALID),
+        .s_axi_awaddr(axi_smc_M12_AXI_AWADDR),
+        .s_axi_awprot(axi_smc_M12_AXI_AWPROT),
+        .s_axi_awready(axi_smc_M12_AXI_AWREADY),
+        .s_axi_awvalid(axi_smc_M12_AXI_AWVALID),
+        .s_axi_bready(axi_smc_M12_AXI_BREADY),
+        .s_axi_bresp(axi_smc_M12_AXI_BRESP),
+        .s_axi_bvalid(axi_smc_M12_AXI_BVALID),
+        .s_axi_rdata(axi_smc_M12_AXI_RDATA),
+        .s_axi_rready(axi_smc_M12_AXI_RREADY),
+        .s_axi_rresp(axi_smc_M12_AXI_RRESP),
+        .s_axi_rvalid(axi_smc_M12_AXI_RVALID),
+        .s_axi_wdata(axi_smc_M12_AXI_WDATA),
+        .s_axi_wready(axi_smc_M12_AXI_WREADY),
+        .s_axi_wstrb(axi_smc_M12_AXI_WSTRB),
+        .s_axi_wvalid(axi_smc_M12_AXI_WVALID),
+        .sdata(sdata_in_0));
   led_blinker_util_ds_buf_1 util_ds_buf
        (.IBUF_DS_N(pcie_refclk_clk_n),
         .IBUF_DS_P(pcie_refclk_clk_p),

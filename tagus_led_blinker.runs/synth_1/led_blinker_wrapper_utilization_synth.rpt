@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-| Date         : Mon Nov 30 20:14:14 2026
+| Date         : Wed Dec  2 07:33:35 2026
 | Host         : capybara running 64-bit Ubuntu 24.04.5 LTS
 | Command      : report_utilization -file led_blinker_wrapper_utilization_synth.rpt -pb led_blinker_wrapper_utilization_synth.pb
 | Design       : led_blinker_wrapper
@@ -95,7 +95,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +-----------------------------+------+-------+------------+-----------+-------+
 |          Site Type          | Used | Fixed | Prohibited | Available | Util% |
 +-----------------------------+------+-------+------------+-----------+-------+
-| Bonded IOB                  |   28 |     0 |          0 |       285 |  9.82 |
+| Bonded IOB                  |   31 |     0 |          0 |       285 | 10.88 |
 | Bonded IPADs                |    0 |     0 |          0 |        14 |  0.00 |
 | Bonded OPADs                |    0 |     0 |          0 |         8 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |          0 |        10 |  0.00 |
@@ -154,7 +154,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| IBUF     |   20 |                  IO |
+| IBUF     |   23 |                  IO |
 | OBUFT    |    8 |                  IO |
 | OBUF     |    8 |                  IO |
 +----------+------+---------------------+
@@ -168,6 +168,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +--------------------------------------+------+
 | led_blinker_xdma_0_0                 |    1 |
 | led_blinker_util_ds_buf_1            |    1 |
+| led_blinker_tdm_rx_slave_0_0         |    1 |
 | led_blinker_rst_mig_7series_0_100M_2 |    1 |
 | led_blinker_rst_clk_wiz_100M_0       |    1 |
 | led_blinker_mig_7series_0_0          |    1 |
@@ -189,6 +190,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | led_blinker_axi_iic_0_0              |    1 |
 | led_blinker_axi_gpio_1_0             |    1 |
 | led_blinker_axi_gpio_0_0             |    1 |
+| led_blinker_axi_dma_0_0              |    1 |
 | led_blinker_axi_bram_ctrl_0_bram_0   |    1 |
 | led_blinker_axi_bram_ctrl_0_0        |    1 |
 +--------------------------------------+------+

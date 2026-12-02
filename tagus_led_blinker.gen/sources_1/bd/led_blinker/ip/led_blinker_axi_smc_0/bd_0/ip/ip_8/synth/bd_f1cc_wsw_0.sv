@@ -52,7 +52,7 @@
 
 (* X_CORE_INFO = "sc_switchboard_v1_0_9_top,Vivado 2025.2" *)
 (* CHECK_LICENSE_TYPE = "bd_f1cc_wsw_0,sc_switchboard_v1_0_9_top,{}" *)
-(* CORE_GENERATION_INFO = "bd_f1cc_wsw_0,sc_switchboard_v1_0_9_top,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=ip,x_ipName=sc_switchboard,x_ipVersion=1.0,x_ipCoreRevision=9,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_PAYLD_WIDTH=171,K_MAX_INFO_WIDTH=1,C_S_PIPELINES=0,C_M_PIPELINES=1,C_S_LATENCY=0,C_NUM_SI=5,C_NUM_MI=12,C_TESTING_MODE=0,C_CONNECTIVITY=0b111111111111111111111111111111111111111111111111111111111111}" *)
+(* CORE_GENERATION_INFO = "bd_f1cc_wsw_0,sc_switchboard_v1_0_9_top,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=ip,x_ipName=sc_switchboard,x_ipVersion=1.0,x_ipCoreRevision=9,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_PAYLD_WIDTH=173,K_MAX_INFO_WIDTH=1,C_S_PIPELINES=0,C_M_PIPELINES=1,C_S_LATENCY=0,C_NUM_SI=8,C_NUM_MI=14,C_TESTING_MODE=0,C_CONNECTIVITY=0b0000000001100000000000011000000000000110001111111111111111111111111111111111111111111111111111111111111111111111}" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module bd_f1cc_wsw_0 (
   aclk,
@@ -77,50 +77,51 @@ input wire aclk;
 (* X_INTERFACE_MODE = "slave" *)
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME aclken, POLARITY ACTIVE_LOW" *)
 input wire aclken;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC SEND [11:0] [11:0], xilinx.com:interface:sc:1.0 S01_SC SEND [11:0] [23:12], xilinx.com:interface:sc:1.0 S02_SC SEND [11:0] [35:24], xilinx.com:interface:sc:1.0 S03_SC SEND [11:0] [47:36], xilinx.com:interface:sc:1.0 S04_SC SEND [11:0] [59:48]" *)
-(* X_INTERFACE_MODE = "slave S00_SC, slave S01_SC, slave S02_SC, slave S03_SC, slave S04_SC" *)
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC SEND [13:0] [13:0], xilinx.com:interface:sc:1.0 S01_SC SEND [13:0] [27:14], xilinx.com:interface:sc:1.0 S02_SC SEND [13:0] [41:28], xilinx.com:interface:sc:1.0 S03_SC SEND [13:0] [55:42], xilinx.com:interface:sc:1.0 S04_SC SEND [13:0] [69:56], xilinx.com:interface:sc:1.0 S05_SC SEND [13:0] [83:70], xilinx.com:interface:sc:1.0 S06_SC SEND [13:0] [97:84], xilinx.com:interface:sc:1.0 S07_SC SEND [13:0] [111:98]" *)
+(* X_INTERFACE_MODE = "slave S00_SC, slave S01_SC, slave S02_SC, slave S03_SC, slave S04_SC, slave S05_SC, slave S06_SC, slave S07_SC" *)
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME S00_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC, XIL_INTERFACENAME S01_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC, XIL_INTERFACENAME S02_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC, XIL_INTERFACENAME S03_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_\
-SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC, XIL_INTERFACENAME S04_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC" *)
-input wire [59 : 0] s_sc_send;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC REQ [11:0] [11:0], xilinx.com:interface:sc:1.0 S01_SC REQ [11:0] [23:12], xilinx.com:interface:sc:1.0 S02_SC REQ [11:0] [35:24], xilinx.com:interface:sc:1.0 S03_SC REQ [11:0] [47:36], xilinx.com:interface:sc:1.0 S04_SC REQ [11:0] [59:48]" *)
-input wire [59 : 0] s_sc_req;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC INFO [11:0] [11:0], xilinx.com:interface:sc:1.0 S01_SC INFO [11:0] [23:12], xilinx.com:interface:sc:1.0 S02_SC INFO [11:0] [35:24], xilinx.com:interface:sc:1.0 S03_SC INFO [11:0] [47:36], xilinx.com:interface:sc:1.0 S04_SC INFO [11:0] [59:48]" *)
-input wire [59 : 0] s_sc_info;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC PAYLD [170:0] [170:0], xilinx.com:interface:sc:1.0 S01_SC PAYLD [170:0] [341:171], xilinx.com:interface:sc:1.0 S02_SC PAYLD [170:0] [512:342], xilinx.com:interface:sc:1.0 S03_SC PAYLD [170:0] [683:513], xilinx.com:interface:sc:1.0 S04_SC PAYLD [170:0] [854:684]" *)
-input wire [854 : 0] s_sc_payld;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC RECV [11:0] [11:0], xilinx.com:interface:sc:1.0 S01_SC RECV [11:0] [23:12], xilinx.com:interface:sc:1.0 S02_SC RECV [11:0] [35:24], xilinx.com:interface:sc:1.0 S03_SC RECV [11:0] [47:36], xilinx.com:interface:sc:1.0 S04_SC RECV [11:0] [59:48]" *)
-output wire [59 : 0] s_sc_recv;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC RECV [4:0] [4:0], xilinx.com:interface:sc:1.0 M01_SC RECV [4:0] [9:5], xilinx.com:interface:sc:1.0 M02_SC RECV [4:0] [14:10], xilinx.com:interface:sc:1.0 M03_SC RECV [4:0] [19:15], xilinx.com:interface:sc:1.0 M04_SC RECV [4:0] [24:20], xilinx.com:interface:sc:1.0 M05_SC RECV [4:0] [29:25], xilinx.com:interface:sc:1.0 M06_SC RECV [4:0] [34:30], xilinx.com:interface:sc:1.0 M07_SC RECV [4:0] [39:35], xilinx.com:interface:sc:1.0 M08_SC RECV [4:0] [44:40], xilinx.co\
-m:interface:sc:1.0 M09_SC RECV [4:0] [49:45], xilinx.com:interface:sc:1.0 M10_SC RECV [4:0] [54:50], xilinx.com:interface:sc:1.0 M11_SC RECV [4:0] [59:55]" *)
-(* X_INTERFACE_MODE = "master M00_SC, master M01_SC, master M02_SC, master M03_SC, master M04_SC, master M05_SC, master M06_SC, master M07_SC, master M08_SC, master M09_SC, master M10_SC, master M11_SC" *)
-input wire [59 : 0] m_sc_recv;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC SEND [4:0] [4:0], xilinx.com:interface:sc:1.0 M01_SC SEND [4:0] [9:5], xilinx.com:interface:sc:1.0 M02_SC SEND [4:0] [14:10], xilinx.com:interface:sc:1.0 M03_SC SEND [4:0] [19:15], xilinx.com:interface:sc:1.0 M04_SC SEND [4:0] [24:20], xilinx.com:interface:sc:1.0 M05_SC SEND [4:0] [29:25], xilinx.com:interface:sc:1.0 M06_SC SEND [4:0] [34:30], xilinx.com:interface:sc:1.0 M07_SC SEND [4:0] [39:35], xilinx.com:interface:sc:1.0 M08_SC SEND [4:0] [44:40], xilinx.co\
-m:interface:sc:1.0 M09_SC SEND [4:0] [49:45], xilinx.com:interface:sc:1.0 M10_SC SEND [4:0] [54:50], xilinx.com:interface:sc:1.0 M11_SC SEND [4:0] [59:55]" *)
-output wire [59 : 0] m_sc_send;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC REQ [4:0] [4:0], xilinx.com:interface:sc:1.0 M01_SC REQ [4:0] [9:5], xilinx.com:interface:sc:1.0 M02_SC REQ [4:0] [14:10], xilinx.com:interface:sc:1.0 M03_SC REQ [4:0] [19:15], xilinx.com:interface:sc:1.0 M04_SC REQ [4:0] [24:20], xilinx.com:interface:sc:1.0 M05_SC REQ [4:0] [29:25], xilinx.com:interface:sc:1.0 M06_SC REQ [4:0] [34:30], xilinx.com:interface:sc:1.0 M07_SC REQ [4:0] [39:35], xilinx.com:interface:sc:1.0 M08_SC REQ [4:0] [44:40], xilinx.com:interfa\
-ce:sc:1.0 M09_SC REQ [4:0] [49:45], xilinx.com:interface:sc:1.0 M10_SC REQ [4:0] [54:50], xilinx.com:interface:sc:1.0 M11_SC REQ [4:0] [59:55]" *)
-output wire [59 : 0] m_sc_req;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC INFO [4:0] [4:0], xilinx.com:interface:sc:1.0 M01_SC INFO [4:0] [9:5], xilinx.com:interface:sc:1.0 M02_SC INFO [4:0] [14:10], xilinx.com:interface:sc:1.0 M03_SC INFO [4:0] [19:15], xilinx.com:interface:sc:1.0 M04_SC INFO [4:0] [24:20], xilinx.com:interface:sc:1.0 M05_SC INFO [4:0] [29:25], xilinx.com:interface:sc:1.0 M06_SC INFO [4:0] [34:30], xilinx.com:interface:sc:1.0 M07_SC INFO [4:0] [39:35], xilinx.com:interface:sc:1.0 M08_SC INFO [4:0] [44:40], xilinx.co\
-m:interface:sc:1.0 M09_SC INFO [4:0] [49:45], xilinx.com:interface:sc:1.0 M10_SC INFO [4:0] [54:50], xilinx.com:interface:sc:1.0 M11_SC INFO [4:0] [59:55]" *)
-output wire [59 : 0] m_sc_info;
-(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC PAYLD [170:0] [170:0], xilinx.com:interface:sc:1.0 M01_SC PAYLD [170:0] [341:171], xilinx.com:interface:sc:1.0 M02_SC PAYLD [170:0] [512:342], xilinx.com:interface:sc:1.0 M03_SC PAYLD [170:0] [683:513], xilinx.com:interface:sc:1.0 M04_SC PAYLD [170:0] [854:684], xilinx.com:interface:sc:1.0 M05_SC PAYLD [170:0] [1025:855], xilinx.com:interface:sc:1.0 M06_SC PAYLD [170:0] [1196:1026], xilinx.com:interface:sc:1.0 M07_SC PAYLD [170:0] [1367:1197], xilinx.com:interf\
-ace:sc:1.0 M08_SC PAYLD [170:0] [1538:1368], xilinx.com:interface:sc:1.0 M09_SC PAYLD [170:0] [1709:1539], xilinx.com:interface:sc:1.0 M10_SC PAYLD [170:0] [1880:1710], xilinx.com:interface:sc:1.0 M11_SC PAYLD [170:0] [2051:1881]" *)
-output wire [2051 : 0] m_sc_payld;
+SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC, XIL_INTERFACENAME S04_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC, XIL_INTERFACENAME S05_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC, XIL_INTERFACENAME S06_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:\
+M12_SC:M13_SC:M14_SC:M15_SC, XIL_INTERFACENAME S07_SC, BRIDGES M00_SC:M01_SC:M02_SC:M03_SC:M04_SC:M05_SC:M06_SC:M07_SC:M08_SC:M09_SC:M10_SC:M11_SC:M12_SC:M13_SC:M14_SC:M15_SC" *)
+input wire [111 : 0] s_sc_send;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC REQ [13:0] [13:0], xilinx.com:interface:sc:1.0 S01_SC REQ [13:0] [27:14], xilinx.com:interface:sc:1.0 S02_SC REQ [13:0] [41:28], xilinx.com:interface:sc:1.0 S03_SC REQ [13:0] [55:42], xilinx.com:interface:sc:1.0 S04_SC REQ [13:0] [69:56], xilinx.com:interface:sc:1.0 S05_SC REQ [13:0] [83:70], xilinx.com:interface:sc:1.0 S06_SC REQ [13:0] [97:84], xilinx.com:interface:sc:1.0 S07_SC REQ [13:0] [111:98]" *)
+input wire [111 : 0] s_sc_req;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC INFO [13:0] [13:0], xilinx.com:interface:sc:1.0 S01_SC INFO [13:0] [27:14], xilinx.com:interface:sc:1.0 S02_SC INFO [13:0] [41:28], xilinx.com:interface:sc:1.0 S03_SC INFO [13:0] [55:42], xilinx.com:interface:sc:1.0 S04_SC INFO [13:0] [69:56], xilinx.com:interface:sc:1.0 S05_SC INFO [13:0] [83:70], xilinx.com:interface:sc:1.0 S06_SC INFO [13:0] [97:84], xilinx.com:interface:sc:1.0 S07_SC INFO [13:0] [111:98]" *)
+input wire [111 : 0] s_sc_info;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC PAYLD [172:0] [172:0], xilinx.com:interface:sc:1.0 S01_SC PAYLD [172:0] [345:173], xilinx.com:interface:sc:1.0 S02_SC PAYLD [172:0] [518:346], xilinx.com:interface:sc:1.0 S03_SC PAYLD [172:0] [691:519], xilinx.com:interface:sc:1.0 S04_SC PAYLD [172:0] [864:692], xilinx.com:interface:sc:1.0 S05_SC PAYLD [172:0] [1037:865], xilinx.com:interface:sc:1.0 S06_SC PAYLD [172:0] [1210:1038], xilinx.com:interface:sc:1.0 S07_SC PAYLD [172:0] [1383:1211]" *)
+input wire [1383 : 0] s_sc_payld;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 S00_SC RECV [13:0] [13:0], xilinx.com:interface:sc:1.0 S01_SC RECV [13:0] [27:14], xilinx.com:interface:sc:1.0 S02_SC RECV [13:0] [41:28], xilinx.com:interface:sc:1.0 S03_SC RECV [13:0] [55:42], xilinx.com:interface:sc:1.0 S04_SC RECV [13:0] [69:56], xilinx.com:interface:sc:1.0 S05_SC RECV [13:0] [83:70], xilinx.com:interface:sc:1.0 S06_SC RECV [13:0] [97:84], xilinx.com:interface:sc:1.0 S07_SC RECV [13:0] [111:98]" *)
+output wire [111 : 0] s_sc_recv;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC RECV [7:0] [7:0], xilinx.com:interface:sc:1.0 M01_SC RECV [7:0] [15:8], xilinx.com:interface:sc:1.0 M02_SC RECV [7:0] [23:16], xilinx.com:interface:sc:1.0 M03_SC RECV [7:0] [31:24], xilinx.com:interface:sc:1.0 M04_SC RECV [7:0] [39:32], xilinx.com:interface:sc:1.0 M05_SC RECV [7:0] [47:40], xilinx.com:interface:sc:1.0 M06_SC RECV [7:0] [55:48], xilinx.com:interface:sc:1.0 M07_SC RECV [7:0] [63:56], xilinx.com:interface:sc:1.0 M08_SC RECV [7:0] [71:64], xilinx.c\
+om:interface:sc:1.0 M09_SC RECV [7:0] [79:72], xilinx.com:interface:sc:1.0 M10_SC RECV [7:0] [87:80], xilinx.com:interface:sc:1.0 M11_SC RECV [7:0] [95:88], xilinx.com:interface:sc:1.0 M12_SC RECV [7:0] [103:96], xilinx.com:interface:sc:1.0 M13_SC RECV [7:0] [111:104]" *)
+(* X_INTERFACE_MODE = "master M00_SC, master M01_SC, master M02_SC, master M03_SC, master M04_SC, master M05_SC, master M06_SC, master M07_SC, master M08_SC, master M09_SC, master M10_SC, master M11_SC, master M12_SC, master M13_SC" *)
+input wire [111 : 0] m_sc_recv;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC SEND [7:0] [7:0], xilinx.com:interface:sc:1.0 M01_SC SEND [7:0] [15:8], xilinx.com:interface:sc:1.0 M02_SC SEND [7:0] [23:16], xilinx.com:interface:sc:1.0 M03_SC SEND [7:0] [31:24], xilinx.com:interface:sc:1.0 M04_SC SEND [7:0] [39:32], xilinx.com:interface:sc:1.0 M05_SC SEND [7:0] [47:40], xilinx.com:interface:sc:1.0 M06_SC SEND [7:0] [55:48], xilinx.com:interface:sc:1.0 M07_SC SEND [7:0] [63:56], xilinx.com:interface:sc:1.0 M08_SC SEND [7:0] [71:64], xilinx.c\
+om:interface:sc:1.0 M09_SC SEND [7:0] [79:72], xilinx.com:interface:sc:1.0 M10_SC SEND [7:0] [87:80], xilinx.com:interface:sc:1.0 M11_SC SEND [7:0] [95:88], xilinx.com:interface:sc:1.0 M12_SC SEND [7:0] [103:96], xilinx.com:interface:sc:1.0 M13_SC SEND [7:0] [111:104]" *)
+output wire [111 : 0] m_sc_send;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC REQ [7:0] [7:0], xilinx.com:interface:sc:1.0 M01_SC REQ [7:0] [15:8], xilinx.com:interface:sc:1.0 M02_SC REQ [7:0] [23:16], xilinx.com:interface:sc:1.0 M03_SC REQ [7:0] [31:24], xilinx.com:interface:sc:1.0 M04_SC REQ [7:0] [39:32], xilinx.com:interface:sc:1.0 M05_SC REQ [7:0] [47:40], xilinx.com:interface:sc:1.0 M06_SC REQ [7:0] [55:48], xilinx.com:interface:sc:1.0 M07_SC REQ [7:0] [63:56], xilinx.com:interface:sc:1.0 M08_SC REQ [7:0] [71:64], xilinx.com:interf\
+ace:sc:1.0 M09_SC REQ [7:0] [79:72], xilinx.com:interface:sc:1.0 M10_SC REQ [7:0] [87:80], xilinx.com:interface:sc:1.0 M11_SC REQ [7:0] [95:88], xilinx.com:interface:sc:1.0 M12_SC REQ [7:0] [103:96], xilinx.com:interface:sc:1.0 M13_SC REQ [7:0] [111:104]" *)
+output wire [111 : 0] m_sc_req;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC INFO [7:0] [7:0], xilinx.com:interface:sc:1.0 M01_SC INFO [7:0] [15:8], xilinx.com:interface:sc:1.0 M02_SC INFO [7:0] [23:16], xilinx.com:interface:sc:1.0 M03_SC INFO [7:0] [31:24], xilinx.com:interface:sc:1.0 M04_SC INFO [7:0] [39:32], xilinx.com:interface:sc:1.0 M05_SC INFO [7:0] [47:40], xilinx.com:interface:sc:1.0 M06_SC INFO [7:0] [55:48], xilinx.com:interface:sc:1.0 M07_SC INFO [7:0] [63:56], xilinx.com:interface:sc:1.0 M08_SC INFO [7:0] [71:64], xilinx.c\
+om:interface:sc:1.0 M09_SC INFO [7:0] [79:72], xilinx.com:interface:sc:1.0 M10_SC INFO [7:0] [87:80], xilinx.com:interface:sc:1.0 M11_SC INFO [7:0] [95:88], xilinx.com:interface:sc:1.0 M12_SC INFO [7:0] [103:96], xilinx.com:interface:sc:1.0 M13_SC INFO [7:0] [111:104]" *)
+output wire [111 : 0] m_sc_info;
+(* X_INTERFACE_INFO = "xilinx.com:interface:sc:1.0 M00_SC PAYLD [172:0] [172:0], xilinx.com:interface:sc:1.0 M01_SC PAYLD [172:0] [345:173], xilinx.com:interface:sc:1.0 M02_SC PAYLD [172:0] [518:346], xilinx.com:interface:sc:1.0 M03_SC PAYLD [172:0] [691:519], xilinx.com:interface:sc:1.0 M04_SC PAYLD [172:0] [864:692], xilinx.com:interface:sc:1.0 M05_SC PAYLD [172:0] [1037:865], xilinx.com:interface:sc:1.0 M06_SC PAYLD [172:0] [1210:1038], xilinx.com:interface:sc:1.0 M07_SC PAYLD [172:0] [1383:1211], xilinx.com:interf\
+ace:sc:1.0 M08_SC PAYLD [172:0] [1556:1384], xilinx.com:interface:sc:1.0 M09_SC PAYLD [172:0] [1729:1557], xilinx.com:interface:sc:1.0 M10_SC PAYLD [172:0] [1902:1730], xilinx.com:interface:sc:1.0 M11_SC PAYLD [172:0] [2075:1903], xilinx.com:interface:sc:1.0 M12_SC PAYLD [172:0] [2248:2076], xilinx.com:interface:sc:1.0 M13_SC PAYLD [172:0] [2421:2249]" *)
+output wire [2421 : 0] m_sc_payld;
 
   sc_switchboard_v1_0_9_top #(
-    .C_PAYLD_WIDTH(171),
+    .C_PAYLD_WIDTH(173),
     .K_MAX_INFO_WIDTH(1),
     .C_S_PIPELINES(0),
     .C_M_PIPELINES(1),
     .C_S_LATENCY(0),
-    .C_NUM_SI(5),
-    .C_NUM_MI(12),
+    .C_NUM_SI(8),
+    .C_NUM_MI(14),
     .C_TESTING_MODE(0),
-    .C_CONNECTIVITY(60'B111111111111111111111111111111111111111111111111111111111111)
+    .C_CONNECTIVITY(112'B0000000001100000000000011000000000000110001111111111111111111111111111111111111111111111111111111111111111111111)
   ) inst (
     .aclk(aclk),
     .aclken(aclken),
-    .connectivity(60'B111111111111111111111111111111111111111111111111111111111111),
+    .connectivity(112'B0000000001100000000000011000000000000110001111111111111111111111111111111111111111111111111111111111111111111111),
     .s_sc_send(s_sc_send),
     .s_sc_req(s_sc_req),
     .s_sc_info(s_sc_info),

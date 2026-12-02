@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a200tfbg484-2" LaunchTime="1796087625" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/led_blinker_wrapper.dcp">
+<GenRun Id="synth_1" LaunchPart="xc7a200tfbg484-2" LaunchTime="1796214785" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/led_blinker_wrapper.dcp">
   <File Type="VDS-TIMING-PB" Name="led_blinker_wrapper_timing_summary_synth.pb"/>
   <File Type="VDS-TIMINGSUMMARY" Name="led_blinker_wrapper_timing_summary_synth.rpt"/>
   <File Type="RDS-DCP" Name="led_blinker_wrapper.dcp"/>
@@ -36,6 +36,15 @@
       <FileInfo>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="IsVisible" Val="1"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/TDM2AXIS_receiver/tdm_rx_slave.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../rtl/TDM2AXIS_receiver/tdm_rx_slave.v"/>
+        <Attr Name="ImportTime" Val="1796174094"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
     <File Path="$PSRCDIR/sources_1/bd/led_blinker/led_blinker.bd">
@@ -86,11 +95,15 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
+      <Desc>Vivado Synthesis Defaults</Desc>
+    </StratHandle>
     <Step Id="synth_design"/>
   </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="led_blinker_tdm_rx_slave_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="led_blinker_axi_smc_0"/>
   <BlockFileSet Type="BlockSrcs" Name="led_blinker_axi_gpio_1_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="led_blinker_axi_dma_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="led_blinker_axi_iic_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="led_blinker_dlmb_bram_if_cntlr_0"/>
   <BlockFileSet Type="BlockSrcs" Name="led_blinker_ilmb_bram_if_cntlr_0"/>

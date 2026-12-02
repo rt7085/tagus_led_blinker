@@ -112,7 +112,10 @@ COMPONENT led_blinker
     SFP2_TX_FLT : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
     SFP2_RX_LOS : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
     SFP2_MOD_ABS : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-    CS2000_LOCK : IN STD_LOGIC_VECTOR(0 DOWNTO 0)
+    CS2000_LOCK : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
+    bclk_0 : IN STD_LOGIC;
+    fsync_0 : IN STD_LOGIC;
+    sdata_in_0 : IN STD_LOGIC_VECTOR(0 DOWNTO 0)
   );
 END COMPONENT;
 -- COMP_TAG_END ------  End cut for COMPONENT Declaration  ------
@@ -182,7 +185,10 @@ your_instance_name : led_blinker
     SFP2_TX_FLT => SFP2_TX_FLT,
     SFP2_RX_LOS => SFP2_RX_LOS,
     SFP2_MOD_ABS => SFP2_MOD_ABS,
-    CS2000_LOCK => CS2000_LOCK
+    CS2000_LOCK => CS2000_LOCK,
+    bclk_0 => bclk_0,
+    fsync_0 => fsync_0,
+    sdata_in_0 => sdata_in_0
   );
 -- INST_TAG_END ------  End cut for INSTANTIATION Template  ------
 

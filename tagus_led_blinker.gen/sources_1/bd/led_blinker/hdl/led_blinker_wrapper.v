@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-//Date        : Thu Nov 26 20:15:04 2026
+//Date        : Tue Dec  1 21:04:18 2026
 //Host        : capybara running 64-bit Ubuntu 24.04.5 LTS
 //Command     : generate_target led_blinker_wrapper.bd
 //Design      : led_blinker_wrapper
@@ -28,6 +28,7 @@ module led_blinker_wrapper
     SFP2_RX_LOS,
     SFP2_TX_DSBL,
     SFP2_TX_FLT,
+    bclk_0,
     clk,
     ddr3_sdram_addr,
     ddr3_sdram_ba,
@@ -44,6 +45,7 @@ module led_blinker_wrapper
     ddr3_sdram_ras_n,
     ddr3_sdram_reset_n,
     ddr3_sdram_we_n,
+    fsync_0,
     pcie_perstn,
     pcie_refclk_clk_n,
     pcie_refclk_clk_p,
@@ -53,6 +55,7 @@ module led_blinker_wrapper
     pcie_txp,
     reset,
     rgb_led_tri_o,
+    sdata_in_0,
     usb_uart_rxd,
     usb_uart_txd);
   input [0:0]CS2000_LOCK;
@@ -72,6 +75,7 @@ module led_blinker_wrapper
   input [0:0]SFP2_RX_LOS;
   output [0:0]SFP2_TX_DSBL;
   input [0:0]SFP2_TX_FLT;
+  input bclk_0;
   input clk;
   output [13:0]ddr3_sdram_addr;
   output [2:0]ddr3_sdram_ba;
@@ -88,6 +92,7 @@ module led_blinker_wrapper
   output ddr3_sdram_ras_n;
   output ddr3_sdram_reset_n;
   output ddr3_sdram_we_n;
+  input fsync_0;
   input pcie_perstn;
   input pcie_refclk_clk_n;
   input pcie_refclk_clk_p;
@@ -97,6 +102,7 @@ module led_blinker_wrapper
   output pcie_txp;
   input reset;
   output [2:0]rgb_led_tri_o;
+  input [0:0]sdata_in_0;
   input usb_uart_rxd;
   output usb_uart_txd;
 
@@ -141,6 +147,7 @@ module led_blinker_wrapper
   wire [0:0]SFP2_RX_LOS;
   wire [0:0]SFP2_TX_DSBL;
   wire [0:0]SFP2_TX_FLT;
+  wire bclk_0;
   wire clk;
   wire [13:0]ddr3_sdram_addr;
   wire [2:0]ddr3_sdram_ba;
@@ -157,6 +164,7 @@ module led_blinker_wrapper
   wire ddr3_sdram_ras_n;
   wire ddr3_sdram_reset_n;
   wire ddr3_sdram_we_n;
+  wire fsync_0;
   wire pcie_perstn;
   wire pcie_refclk_clk_n;
   wire pcie_refclk_clk_p;
@@ -166,6 +174,7 @@ module led_blinker_wrapper
   wire pcie_txp;
   wire reset;
   wire [2:0]rgb_led_tri_o;
+  wire [0:0]sdata_in_0;
   wire usb_uart_rxd;
   wire usb_uart_txd;
 
@@ -243,6 +252,7 @@ module led_blinker_wrapper
         .SFP2_RX_LOS(SFP2_RX_LOS),
         .SFP2_TX_DSBL(SFP2_TX_DSBL),
         .SFP2_TX_FLT(SFP2_TX_FLT),
+        .bclk_0(bclk_0),
         .clk(clk),
         .ddr3_sdram_addr(ddr3_sdram_addr),
         .ddr3_sdram_ba(ddr3_sdram_ba),
@@ -259,6 +269,7 @@ module led_blinker_wrapper
         .ddr3_sdram_ras_n(ddr3_sdram_ras_n),
         .ddr3_sdram_reset_n(ddr3_sdram_reset_n),
         .ddr3_sdram_we_n(ddr3_sdram_we_n),
+        .fsync_0(fsync_0),
         .pcie_perstn(pcie_perstn),
         .pcie_refclk_clk_n(pcie_refclk_clk_n),
         .pcie_refclk_clk_p(pcie_refclk_clk_p),
@@ -268,6 +279,7 @@ module led_blinker_wrapper
         .pcie_txp(pcie_txp),
         .reset(reset),
         .rgb_led_tri_o(rgb_led_tri_o),
+        .sdata_in_0(sdata_in_0),
         .usb_uart_rxd(usb_uart_rxd),
         .usb_uart_txd(usb_uart_txd));
 endmodule
